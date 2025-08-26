@@ -71,3 +71,5 @@ src/
 │── redux/          # Redux store, slices
 │── App.jsx         # App routes
 │── main.jsx        # Entry point
+
+GitHub Repo https://github.com/
